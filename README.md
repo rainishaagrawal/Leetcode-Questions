@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/rainishaagrawal/Leetcode-Questions/tree/master/0043-multiply-strings) |
+| [0067-add-binary](https://github.com/rainishaagrawal/Leetcode-Questions/tree/master/0067-add-binary) |
 | [0412-fizz-buzz](https://github.com/rainishaagrawal/Leetcode-Questions/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/rainishaagrawal/Leetcode-Questions/tree/master/0415-add-strings) |
 | [0495-teemo-attacking](https://github.com/rainishaagrawal/Leetcode-Questions/tree/master/0495-teemo-attacking) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/rainishaagrawal/Leetcode-Questions/tree/master/0007-reverse-integer) |
 | [0029-divide-two-integers](https://github.com/rainishaagrawal/Leetcode-Questions/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/rainishaagrawal/Leetcode-Questions/tree/master/0043-multiply-strings) |
+| [0067-add-binary](https://github.com/rainishaagrawal/Leetcode-Questions/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/rainishaagrawal/Leetcode-Questions/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/rainishaagrawal/Leetcode-Questions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/rainishaagrawal/Leetcode-Questions/tree/master/0171-excel-sheet-column-number) |
@@ -184,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/rainishaagrawal/Leetcode-Questions/tree/master/0029-divide-two-integers) |
+| [0067-add-binary](https://github.com/rainishaagrawal/Leetcode-Questions/tree/master/0067-add-binary) |
 | [0190-reverse-bits](https://github.com/rainishaagrawal/Leetcode-Questions/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/rainishaagrawal/Leetcode-Questions/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/rainishaagrawal/Leetcode-Questions/tree/master/0231-power-of-two) |
@@ -210,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/rainishaagrawal/Leetcode-Questions/tree/master/0020-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/rainishaagrawal/Leetcode-Questions/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/rainishaagrawal/Leetcode-Questions/tree/master/0049-group-anagrams) |
+| [0067-add-binary](https://github.com/rainishaagrawal/Leetcode-Questions/tree/master/0067-add-binary) |
 | [0071-simplify-path](https://github.com/rainishaagrawal/Leetcode-Questions/tree/master/0071-simplify-path) |
 | [0076-minimum-window-substring](https://github.com/rainishaagrawal/Leetcode-Questions/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/rainishaagrawal/Leetcode-Questions/tree/master/0125-valid-palindrome) |
